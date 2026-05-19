@@ -1,0 +1,15 @@
+{
+  "autoUpdatesChannel": "latest",
+  "theme": "dark",
+  "skipAutoPermissionPrompt": true,
+  "mcpServers": {
+    "vercel": {
+      "type": "http",
+      "url": "https://mcp.vercel.com",
+      "headers": {
+        "Authorization": "Bearer SEU_TOKEN_VERCEL_AQUI"
+      }
+    }
+  },
+  "model": "sonnet"
+}

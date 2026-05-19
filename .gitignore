@@ -1,0 +1,31 @@
+# Sessões e cache pessoal
+sessions/
+history.jsonl
+stats-cache.json
+cache/
+tasks/
+todos/
+telemetry/
+paste-cache/
+shell-snapshots/
+session-env/
+mcp-needs-auth-cache.json
+policy-limits.json
+statsig/
+debug/
+downloads/
+file-history/
+backups/
+
+# Dados sensíveis
+settings.local.json
+*.env
+.env*
+*.pem
+*.key
+secrets/
+
+# OS
+.DS_Store
+desktop.ini
+Thumbs.db
